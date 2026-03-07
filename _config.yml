@@ -15,7 +15,7 @@ timezone: 'Asia/Shanghai'
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
-url: https://scunf.github.io/web
+url: https://scunf.github.io/
 root: /web/
 permalink: :year/:month/:day/:title/
 permalink_defaults:
@@ -105,6 +105,6 @@ theme: yun
 ## Docs: https://hexo.io/docs/one-command-deployment
 deploy:
   type: git
-  repo: git@github-scunf:scunf/web.git
+  repo: git@github-scunf:scunf/scunf.github.io.git
   branch: master
-  message: "Site updated: {{ now('YYYY-MM-DD HH:mm:ss') }}"
+
